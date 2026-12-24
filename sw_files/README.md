@@ -88,36 +88,38 @@
 
 ### 4.1 电子设备
 
-| 名称 | 数量 | 备注 | SolidWorks 模型 |
-| --- | --- | --- | --- |
-| 四个电机：SpeedyBee 2006 1950kv | 4 | 配对应电机安装件 | `components/speedybee_2006_motor.SLDPRT` ×4 |
-| 飞控板：MicoAir743 V2 55A飞塔 | 1 | 飞控 | `components/micoair743_v2_fc.SLDPRT` ×1 |
-| 电调板 | 1 | 四合一；电源线从底板后侧挖空处穿出 | `components/micoair_55a_esc.SLDPRT` ×1 |
-| 机载电脑：达妙 Orin NX / 香橙派 5 | 1 | 含散热器 | `components/dm_orin_nx_v2.SLDPRT` ×1（当前装配）；`components/orange_pi_5.SLDPRT`（备选） |
-| 相机：RealSense D435i | 1 | 含相机安装部件 | `components/realsense_d435i.SLDPRT` ×1 |
-| 电池：1300mAh 120C 6s | 1 | 见「电源相关配件」 | `components/battery_1300mah_120C_6s.SLDPRT` ×1 |
-| 电源相关配件 | 1 | 1300mAh 120C 6s；带有560μF电容的总电源线；15cm Orin电脑电源线；1000μF电容；供香橙派使用的UBEC降压模块 | —（未建模） |
-| 桨叶 | 4 | 3.5 寸，2 正 2 反 | —（未建模） |
+
+| 名称                              | 数量 | 备注                                                                                                    | SolidWorks 模型                                                                            |
+| ----------------------------------- | ------ | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| 四个电机：SpeedyBee 2006 1950kv   | 4    | 配对应电机安装件                                                                                        | `components/speedybee_2006_motor.SLDPRT` ×4                                               |
+| 飞控板：MicoAir743 V2 55A飞塔     | 1    | 飞控                                                                                                    | `components/micoair743_v2_fc.SLDPRT` ×1                                                   |
+| 电调板                            | 1    | 四合一；电源线从底板后侧挖空处穿出                                                                      | `components/micoair_55a_esc.SLDPRT` ×1                                                    |
+| 机载电脑：达妙 Orin NX / 香橙派 5 | 1    | 含散热器                                                                                                | `components/dm_orin_nx_v2.SLDPRT` ×1（当前装配）；`components/orange_pi_5.SLDPRT`（备选） |
+| 相机：RealSense D435i             | 1    | 含相机安装部件                                                                                          | `components/realsense_d435i.SLDPRT` ×1                                                    |
+| 电池：1300mAh 120C 6s             | 1    | 见「电源相关配件」                                                                                      | `components/battery_1300mah_120C_6s.SLDPRT` ×1                                            |
+| 电源相关配件                      | 1    | 1300mAh 120C 6s；带有560μF电容的总电源线；15cm Orin电脑电源线；1000μF电容；供香橙派使用的UBEC降压模块 | —（未建模）                                                                               |
+| 桨叶                              | 4    | 3.5 寸，2 正 2 反                                                                                       | —（未建模）                                                                               |
 
 > 备选模块 `components/mtf-02P.SLDPRT`（光流模块）未列入 Notion「电子设备」，当前未装入装配体；底座中心预留其安装槽位。
 
 ### 4.2 连接件
 
-| 名称 | 数量 | 备注 | SolidWorks 模型 |
-| --- | --- | --- | --- |
-| m3x6螺丝 | 2 | 连接相机与相机保护板 | —（未建模） |
-| m3×8 螺丝 | 13 | 自上向下穿入底板与底座的连接孔位，7颗；安装上盖板，6颗 | `connectors/M3x8_hex_socket_head_cap_screw.SLDPRT` ×13 |
-| m3×12 螺丝 | 12 | 底板前侧自下向上穿入，配 40mm 铝柱，2颗；自下向上穿入底座与底板的连接孔位，7颗；连接相机板，3颗 | `connectors/M3x12_socket_head_cap_screw.SLDPRT` ×12 |
-| m3×20 螺丝 | 8 | 固定机载电脑，底板机载电脑侧自下向上穿入，4颗；安装飞控与电调，安装处从底板自上而下穿入，4颗 | `connectors/M3x20_socket_head_cap_screw.SLDPRT` ×8 |
-| m3 紧固螺母 | 7 | 配合飞控、电调的 m3×20 螺丝，4颗；连接相机保护板，3颗 | `connectors/M3_hex_lock_nut_nylon_insert.SLDPRT` ×7 |
-| 19mm 铝柱 | 7 | 从下侧紧固底板与底座的 7 颗 m3×8 螺丝 | `connectors/alu_standoff_D5_L18.SLDPRT` ×7（模型长度 18mm） |
-| 40mm 铝柱 | 2 | 底板前侧，支撑底板前侧与上盖板 | `connectors/alu_standoff_D5_L40.SLDPRT` ×2 |
-| 5mm 尼龙柱 | 4 | 机载电脑四角架起 | `connectors/nylon_hex_standoff_AF5_L5.SLDPRT` ×4 |
-| m3×3 尼龙柱 | 4 | 架起飞控与电调 | `connectors/nylon_hex_standoff_AF5_L3.SLDPRT` ×4 |
-| 28mm 尼龙柱 | 4 | 香橙派 5 版本，机载电脑四角 | —（未建模） |
-| 33mm 尼龙柱 | 4 | Orin NX 版本，机载电脑四角 | —（未建模） |
-| 橡胶垫圈 | 4 | 隔离 orin 板和 32mm 支撑铝柱 | `connectors/3mm_rubber_ring.SLDPRT` ×4 |
-| 30x30亚克力隔离板 | 1 | 隔离电调和下底板 | —（未建模） |
+
+| 名称              | 数量 | 备注                                                                                            | SolidWorks 模型                                              |
+| ------------------- | ------ | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| m3x6螺丝          | 2    | 连接相机与相机保护板                                                                            | —（未建模）                                                 |
+| m3×8 螺丝        | 13   | 自上向下穿入底板与底座的连接孔位，7颗；安装上盖板，6颗                                          | `connectors/M3x8_hex_socket_head_cap_screw.SLDPRT` ×13      |
+| m3×12 螺丝       | 12   | 底板前侧自下向上穿入，配 40mm 铝柱，2颗；自下向上穿入底座与底板的连接孔位，7颗；连接相机板，3颗 | `connectors/M3x12_socket_head_cap_screw.SLDPRT` ×12         |
+| m3×20 螺丝       | 8    | 固定机载电脑，底板机载电脑侧自下向上穿入，4颗；安装飞控与电调，安装处从底板自上而下穿入，4颗    | `connectors/M3x20_socket_head_cap_screw.SLDPRT` ×8          |
+| m3 紧固螺母       | 7    | 配合飞控、电调的 m3×20 螺丝，4颗；连接相机保护板，3颗                                          | `connectors/M3_hex_lock_nut_nylon_insert.SLDPRT` ×7         |
+| 19mm 铝柱         | 7    | 从下侧紧固底板与底座的 7 颗 m3×8 螺丝                                                          | `connectors/alu_standoff_D5_L18.SLDPRT` ×7（模型长度 18mm） |
+| 40mm 铝柱         | 2    | 底板前侧，支撑底板前侧与上盖板                                                                  | `connectors/alu_standoff_D5_L40.SLDPRT` ×2                  |
+| 5mm 尼龙柱        | 4    | 机载电脑四角架起                                                                                | `connectors/nylon_hex_standoff_AF5_L5.SLDPRT` ×4            |
+| m3×3 尼龙柱      | 4    | 架起飞控与电调                                                                                  | `connectors/nylon_hex_standoff_AF5_L3.SLDPRT` ×4            |
+| 28mm 尼龙柱       | 4    | 香橙派 5 版本，机载电脑四角                                                                     | —（未建模）                                                 |
+| 33mm 尼龙柱       | 4    | Orin NX 版本，机载电脑四角                                                                      | —（未建模）                                                 |
+| 橡胶垫圈          | 4    | 隔离 orin 板和 32mm 支撑铝柱                                                                    | `connectors/3mm_rubber_ring.SLDPRT` ×4                      |
+| 30x30亚克力隔离板 | 1    | 隔离电调和下底板                                                                                | —（未建模）                                                 |
 
 > **SolidWorks 模型补充**：当前 `assembly.SLDASM` 已建模 20 种零件 / 78 个实例；Notion 清单中的 m3x6 相机螺丝、28mm / 33mm 尼龙柱、30×30 亚克力隔离板等未建模。机载电脑上方当前使用 `connectors/alu_standoff_D5_L32.SLDPRT`（32mm 铝柱，即 Notion 橡胶垫圈备注中的“32mm 支撑铝柱”）×4，与 `connectors/3mm_rubber_ring.SLDPRT` ×4 配合。
 
@@ -151,5 +153,3 @@ sw_files/
 | 下底板     | `camera&computer-board.SLDPRT`                               | `steps/camera&computer-board.STEP`                                   |
 | 相机保护板 | `cameraprotector_40mm.SLDPRT`、`cameraprotector_45mm.SLDPRT` | `steps/cameraprotector_40mm.STEP`、`steps/cameraprotector_45mm.STEP` |
 | 上盖板     | `upperprotector.SLDPRT`                                      | `steps/upperprotector.STEP`                                          |
-
-> 本 README 截图均由 SolidWorks 2024 打开当前模型直接导出（俯视 / 仰视 / 摆正的正视斜俯视），纯色背景统一裁切，未做渲染合成；`steps/` 仅包含结构件导出，若与 `.SLDPRT` 有出入，以 `.SLDPRT` 与 `assembly.SLDASM` 为准。
