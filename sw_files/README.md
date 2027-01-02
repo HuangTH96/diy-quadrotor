@@ -45,7 +45,7 @@ PA6-DF 一体打印，四个护圈包围桨叶。底座通过 **8 根 18 mm 铝�
 | --- | --- |
 | ![下底板正面](img/cam_computer_board.png) | ![下底板背面](img/cam_computer_board_bottom.png) |
 
-背面示意图尚未显示中心孔组新增的 4 个沉孔，加工时请以[下底板 STEP](steps/camera&computer-board.STEP) 为准。
+背面图中，紧邻中心方向孔的 4 个灰色圆环是 20 × 20 mm 孔组的平底沉孔（Ø5 mm，深 1 mm）。外侧 30.5 × 30.5 mm 孔组的沉孔位于正面。加工尺寸见[下底板 STEP](steps/camera&computer-board.STEP)。
 
 碳纤维板，约 124 × 124 × 3 mm。上方安装机载电脑和相机保护板，下方安装四个 SpeedyBee 2006 1950KV 电机及 MicoAir 55A 飞塔。电调在上，MicoAir743 V2 飞控在下。电机使用 M2 安装孔，飞塔保留 20 × 20 mm 和 30.5 × 30.5 mm 两组孔位。
 
